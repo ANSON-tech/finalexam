@@ -1,0 +1,17 @@
+
+For Problem 1 (Dam Breaking), I simulate the crack growth and floodwater changes over time. 
+I use a priority queue to always fix the most dangerous crack first, which keeps the algorithm efficient even with large inputs. 
+The program reads from standard input and prints either FLOOD (with the time and water level) or SAFE (with the maximum water reached). 
+I also included a helper class, RunAllFloods.java, that runs all twelve provided input files automatically, which made it easier to test and capture results.
+
+For Problem 2 (Downhill Skier), I compute the longest descending path on a grid using DFS with memoization. 
+Each cell checks up to eight neighbors, and memoization ensures that each position is solved only once. 
+The program reads the grid from standard input and outputs a single integer representing the longest valid path. 
+Both programs can be compiled with javac and run using input redirection, and I provided screenshots of console output as required in the assignment instructions.
+
+
+
+
+
+
+
